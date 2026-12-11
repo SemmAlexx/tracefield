@@ -978,6 +978,7 @@ export default function App() {
           <label className="field-label">
             Review note
             <textarea
+              aria-label="Review note"
               value={note}
               maxLength={240}
               onChange={(e) => setNote(e.target.value)}
