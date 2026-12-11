@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "runtime": {
+    "python": "3.13.7",
+    "database": "SQLite 3.53.4",
+    "scope": "owned_local_uploaded_snapshots"
+  },
+  "usesActualSQLite": true,
+  "usesMockDatabase": false,
+  "nativeCheckCount": 29,
+  "checks": [
+    "actual_owned_local_python_sqlite_service",
+    "actual_csv_jsonl_sqlite_inventory",
+    "every_finding_masks_the_whole_value",
+    "no_raw_cell_values_in_api_evidence",
+    "actual_reasoned_review_persisted",
+    "stale_review_cannot_overwrite",
+    "actual_json_download_masks_values_and_excludes_notes",
+    "actual_csv_download_masks_values_and_excludes_notes",
+    "actual_html_download_masks_values_and_excludes_notes",
+    "unchanged_sources_reuse_exact_evidence",
+    "review_retained_for_identical_observation",
+    "actual_new_source_version",
+    "only_changed_source_is_read_again",
+    "finding_delta_is_bound_to_exact_location_and_value",
+    "old_complete_receipt_is_unchanged",
+    "malformed_upload_leaves_no_partial_source",
+    "stale_source_version_rejected",
+    "missing_csrf_rejected",
+    "foreign_origin_rejected",
+    "inventory_never_modifies_original_inputs",
+    "real_child_reached_pending_commit_barrier",
+    "pending_inventory_cannot_export_complete_coverage",
+    "concurrent_inventory_is_blocked_while_owned",
+    "actual_sigkill_restart_records_interruption",
+    "startup_does_not_replay_interrupted_scan",
+    "explicit_new_run_can_reuse_valid_committed_cache",
+    "cache_corruption_is_a_failed_inventory",
+    "failed_inventory_cannot_export_complete_coverage",
+    "complete_receipts_survive_multiple_process_restarts"
+  ],
+  "crashCases": [
+    {
+      "runId": "run_f6b350d1a95e4dbab18c90a12163c7c1",
+      "afterRestartState": "interrupted",
+      "actualSigkill": true,
+      "automaticReplay": false
+    }
+  ],
+  "curatedRuns": 6,
+  "defaultRunId": "run_510628b3c3334c138ce9c1118fdc757e",
+  "downloadEvidence": {
+    "run_67d7bcb9a5c04defb2d594787d059e2e.json": {
+      "sha256": "8a45e95670bdad9ae6817881bae9e36b68f01a2f47084cfa66ba6efb28a368f8",
+      "bytes": 10642
+    },
+    "run_67d7bcb9a5c04defb2d594787d059e2e.csv": {
+      "sha256": "70ef51d2c7aab95ee6d0b62b680dd578be2d9d3dbf1491272ffd78fa0599cdf5",
+      "bytes": 2853
+    },
+    "run_67d7bcb9a5c04defb2d594787d059e2e.html": {
+      "sha256": "1a5e4fd6c703938fdccaca4c76ddb8ebb08a9a861653c044dcd81514345c85ed",
+      "bytes": 6017
+    }
+  },
+  "boundary": "Owned original synthetic snapshots; no filesystem crawling, external databases, cloud credentials or issued-identity verification."
+}

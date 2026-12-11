@@ -1,0 +1,98 @@
+[
+  {
+    "width": 360,
+    "height": 800,
+    "view": "Inventory ↗",
+    "client": 360,
+    "scroll": 360,
+    "pass": true
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "view": "Findings 33",
+    "client": 360,
+    "scroll": 360,
+    "pass": true
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "view": "History 2",
+    "client": 360,
+    "scroll": 360,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "Inventory ↗",
+    "client": 390,
+    "scroll": 390,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "Findings 33",
+    "client": 390,
+    "scroll": 390,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "view": "History 2",
+    "client": 390,
+    "scroll": 390,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "view": "Inventory ↗",
+    "client": 768,
+    "scroll": 768,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "view": "Findings 33",
+    "client": 768,
+    "scroll": 768,
+    "pass": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "view": "History 2",
+    "client": 768,
+    "scroll": 768,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "view": "Inventory ↗",
+    "client": 1440,
+    "scroll": 1440,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "view": "Findings 33",
+    "client": 1440,
+    "scroll": 1440,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "height": 1000,
+    "view": "History 2",
+    "client": 1440,
+    "scroll": 1440,
+    "pass": true
+  }
+]
