@@ -40,13 +40,25 @@ test.beforeEach(async ({ page }, info) => {
       await input.uncheck();
 });
 async function start(page: Page) {
+  const acceptance = page.waitForResponse(
+    (response) =>
+      response.url().endsWith("/api/runs") &&
+      response.request().method() === "POST",
+  );
   await page
     .getByRole("button", { name: "Run inventory ↗", exact: true })
     .click();
+  const response = await acceptance;
+  expect(response.ok()).toBeTruthy();
+  const accepted = await response.json();
+  await expect(page.locator(".run-banner code")).toContainText(
+    accepted.id.slice(0, 10),
+  );
   await expect(page.locator(".run-banner .state")).toHaveText("complete", {
     timeout: 15000,
   });
 }
+
 async function latest(page: Page) {
   const w = await (await page.request.get("/api/workspace")).json();
   return w.runs.find(
@@ -329,7 +341,7 @@ test("three views fit four widths with an eighty-character source name", async (
   for (const width of [360, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
     for (const view of ["Inventory ↗", /^Findings /, /^History /]) {
-      await page.getByRole("button", { name: view }).click();
+      await page.getByRole("button", { name: view, exact: true }).click();
       await expect(page.locator("h1")).toBeVisible();
       expect(
         await page.evaluate(
